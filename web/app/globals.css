@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+ .ring-gradient {background:var(--panel);border:1px solid var(--line)}
+/* Newsprint and spruce */
+:root, [data-theme="dark"] {
+  --ink:#101e1b; --panel:#182924; --panel-2:#213831;
+  --fg:#f7f3e7; --mute:#bdcbc5; --faint:#9aafa6;
+  --line:#30433c; --line-strong:#50685d;
+  --violet:#91dabe; --violet-deep:#15624b; --lime:#ffad7c; --on-lime:#17251e; --warn:#ffb28a;
+  --cat-s:52%; --cat-l:71%; --grain:.018; --card-shadow:0 9px 28px #0002;
+  color-scheme:dark;
+}
+[data-theme="light"] {
+  --ink:#faf8f1; --panel:#fffef9; --panel-2:#f0eee5;
+  --fg:#152d26; --mute:#455c53; --faint:#5e6c64;
+  --line:#dedfd5; --line-strong:#adb9ad;
+  --violet:#12604b; --lime:#a64319; --on-lime:white; --warn:#994116;
+  --cat-s:48%; --cat-l:38%; color-scheme:light;
+}
+button {cursor:pointer}
+button:focus-visible, a:focus-visible {outline:2px solid var(--lime);outline-offset:2px}
+[data-theme="dark"] .bg-violet.text-white {color:var(--ink)}
+@theme inline {
+  --color-ink: var(--ink);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-mute: var(--mute);
+  --color-faint: var(--faint);
+  --color-violet: var(--violet);
+  --color-violet-deep: var(--violet-deep);
+  --color-lime: var(--lime);
+  --color-on-lime: var(--on-lime);
+  --color-warn: var(--warn);
+  --font-sans: "Segoe UI", Arial, sans-serif;
+  --font-mono: Consolas, monospace;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --animate-marquee: marquee 70s linear infinite;
+  --animate-drift: drift 18s ease-in-out infinite alternate;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+}
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes drift {
+  0% { transform: translate3d(-8%, -6%, 0) scale(1); }
+  100% { transform: translate3d(8%, 6%, 0) scale(1.15); }
+}
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+html { background: var(--ink); scroll-behavior: smooth; }
+body {
+  background: var(--ink);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: color-mix(in oklab, var(--violet) 35%, transparent); }
+* { scrollbar-width: thin; scrollbar-color: color-mix(in oklab, var(--fg) 15%, transparent) transparent; }
+
+/* theme switch: the new theme spreads out in a circle from the toggle */
+::view-transition-old(root),
+::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { animation: theme-reveal 0.7s cubic-bezier(0.7, 0, 0.2, 1); }
+@keyframes theme-reveal {
+  from { clip-path: circle(0 at var(--vt-x, 90%) var(--vt-y, 0)); }
+  to { clip-path: circle(150vmax at var(--vt-x, 90%) var(--vt-y, 0)); }
+}
+
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: var(--grain);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.text-gradient {color:var(--lime)}
+.spotlight {position:relative;isolation:isolate}
+/* colour coding: set --h (hue) inline; lightness follows the theme */
+.hue-fill { background: hsl(var(--h) var(--cat-s) var(--cat-l)); }
+.hue-tint { background: hsl(var(--h) var(--cat-s) var(--cat-l) / 0.12); }
+.hue-ring { box-shadow: inset 0 0 0 1px hsl(var(--h) var(--cat-s) var(--cat-l) / 0.35); }
+
+.mask-x { mask-image: linear-gradient(to right, black 93%, transparent); }
+.skeleton {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--fg) 3%, transparent) 25%, color-mix(in oklab, var(--fg) 7%, transparent) 50%, color-mix(in oklab, var(--fg) 3%, transparent) 75%);
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+  ::view-transition-new(root) { animation: none; }
+}

@@ -1,0 +1,1227 @@
+[
+ {
+  "name": "GitLab",
+  "ats": "greenhouse",
+  "slug": "gitlab",
+  "domain": "gitlab.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Samsara",
+  "ats": "greenhouse",
+  "slug": "samsara",
+  "domain": "samsara.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Zscaler",
+  "ats": "greenhouse",
+  "slug": "zscaler",
+  "domain": "zscaler.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Affirm",
+  "ats": "greenhouse",
+  "slug": "affirm",
+  "domain": "affirm.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Coinbase",
+  "ats": "greenhouse",
+  "slug": "coinbase",
+  "domain": "coinbase.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Stripe",
+  "ats": "greenhouse",
+  "slug": "stripe",
+  "domain": "stripe.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Databricks",
+  "ats": "greenhouse",
+  "slug": "databricks",
+  "domain": "databricks.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Pure Storage",
+  "ats": "greenhouse",
+  "slug": "purestorage",
+  "domain": "purestorage.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Twilio",
+  "ats": "greenhouse",
+  "slug": "twilio",
+  "domain": "twilio.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Reddit",
+  "ats": "greenhouse",
+  "slug": "reddit",
+  "domain": "reddit.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Okta",
+  "ats": "greenhouse",
+  "slug": "okta",
+  "domain": "okta.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Instacart",
+  "ats": "greenhouse",
+  "slug": "instacart",
+  "domain": "instacart.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Pinterest",
+  "ats": "greenhouse",
+  "slug": "pinterest",
+  "domain": "pinterest.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "MongoDB",
+  "ats": "greenhouse",
+  "slug": "mongodb",
+  "domain": "mongodb.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Datadog",
+  "ats": "greenhouse",
+  "slug": "datadog",
+  "domain": "datadoghq.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Rubrik",
+  "ats": "greenhouse",
+  "slug": "rubrik",
+  "domain": "rubrik.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Anthropic",
+  "ats": "greenhouse",
+  "slug": "anthropic",
+  "domain": "anthropic.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Dropbox",
+  "ats": "greenhouse",
+  "slug": "dropbox",
+  "domain": "dropbox.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "InMobi",
+  "ats": "greenhouse",
+  "slug": "inmobi",
+  "domain": "inmobi.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Airbnb",
+  "ats": "greenhouse",
+  "slug": "airbnb",
+  "domain": "airbnb.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Harness",
+  "ats": "greenhouse",
+  "slug": "harnessinc",
+  "domain": "harness.io",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "HackerRank",
+  "ats": "greenhouse",
+  "slug": "hackerrank",
+  "domain": "hackerrank.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Roblox",
+  "ats": "greenhouse",
+  "slug": "roblox",
+  "domain": "roblox.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Elastic",
+  "ats": "greenhouse",
+  "slug": "elastic",
+  "domain": "elastic.co",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Druva",
+  "ats": "greenhouse",
+  "slug": "druva",
+  "domain": "druva.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Discord",
+  "ats": "greenhouse",
+  "slug": "discord",
+  "domain": "discord.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Gusto",
+  "ats": "greenhouse",
+  "slug": "gusto",
+  "domain": "gusto.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "CoreWeave",
+  "ats": "greenhouse",
+  "slug": "coreweave",
+  "domain": "coreweave.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Groww",
+  "ats": "greenhouse",
+  "slug": "groww",
+  "domain": "groww.in",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Observe.AI",
+  "ats": "greenhouse",
+  "slug": "observeai",
+  "domain": "observe.ai",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Together AI",
+  "ats": "greenhouse",
+  "slug": "togetherai",
+  "domain": "together.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Airtable",
+  "ats": "greenhouse",
+  "slug": "airtable",
+  "domain": "airtable.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "New Relic",
+  "ats": "greenhouse",
+  "slug": "newrelic",
+  "domain": "newrelic.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Lattice",
+  "ats": "greenhouse",
+  "slug": "lattice",
+  "domain": "lattice.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Coursera",
+  "ats": "greenhouse",
+  "slug": "coursera",
+  "domain": "coursera.org",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Asana",
+  "ats": "greenhouse",
+  "slug": "asana",
+  "domain": "asana.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Vercel",
+  "ats": "greenhouse",
+  "slug": "vercel",
+  "domain": "vercel.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Figma",
+  "ats": "greenhouse",
+  "slug": "figma",
+  "domain": "figma.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Chime",
+  "ats": "greenhouse",
+  "slug": "chime",
+  "domain": "chime.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Scale AI",
+  "ats": "greenhouse",
+  "slug": "scaleai",
+  "domain": "scale.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Duolingo",
+  "ats": "greenhouse",
+  "slug": "duolingo",
+  "domain": "duolingo.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Paytm",
+  "ats": "lever",
+  "slug": "paytm",
+  "domain": "paytm.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Meesho",
+  "ats": "lever",
+  "slug": "meesho",
+  "domain": "meesho.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Zeta",
+  "ats": "lever",
+  "slug": "zeta",
+  "domain": "zeta.tech",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Mindtickle",
+  "ats": "lever",
+  "slug": "mindtickle",
+  "domain": "mindtickle.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "FamPay",
+  "ats": "lever",
+  "slug": "fampay",
+  "domain": "famapp.in",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "CRED",
+  "ats": "lever",
+  "slug": "cred",
+  "domain": "cred.club",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Spotify",
+  "ats": "lever",
+  "slug": "spotify",
+  "domain": "spotify.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "OpenAI",
+  "ats": "ashby",
+  "slug": "openai",
+  "domain": "openai.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "ClickHouse",
+  "ats": "ashby",
+  "slug": "clickhouse",
+  "domain": "clickhouse.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Ramp",
+  "ats": "ashby",
+  "slug": "ramp",
+  "domain": "ramp.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Snowflake",
+  "ats": "ashby",
+  "slug": "snowflake",
+  "domain": "snowflake.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Plaid",
+  "ats": "ashby",
+  "slug": "plaid",
+  "domain": "plaid.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Cohere",
+  "ats": "ashby",
+  "slug": "cohere",
+  "domain": "cohere.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "ElevenLabs",
+  "ats": "ashby",
+  "slug": "elevenlabs",
+  "domain": "elevenlabs.io",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Cerebras",
+  "ats": "ashby",
+  "slug": "cerebras",
+  "domain": "cerebras.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Notion",
+  "ats": "ashby",
+  "slug": "notion",
+  "domain": "notion.so",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Supabase",
+  "ats": "ashby",
+  "slug": "supabase",
+  "domain": "supabase.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Perplexity",
+  "ats": "ashby",
+  "slug": "perplexity",
+  "domain": "perplexity.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Writer",
+  "ats": "ashby",
+  "slug": "writer",
+  "domain": "writer.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Sarvam AI",
+  "ats": "ashby",
+  "slug": "sarvam",
+  "domain": "sarvam.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Replit",
+  "ats": "ashby",
+  "slug": "replit",
+  "domain": "replit.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "LangChain",
+  "ats": "ashby",
+  "slug": "langchain",
+  "domain": "langchain.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Webflow",
+  "ats": "ashby",
+  "slug": "webflow",
+  "domain": "webflow.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Linear",
+  "ats": "ashby",
+  "slug": "linear",
+  "domain": "linear.app",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Anyscale",
+  "ats": "ashby",
+  "slug": "anyscale",
+  "domain": "anyscale.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Plane",
+  "ats": "ashby",
+  "slug": "plane",
+  "domain": "plane.so",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "PostHog",
+  "ats": "ashby",
+  "slug": "posthog",
+  "domain": "posthog.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Atlan",
+  "ats": "ashby",
+  "slug": "atlan",
+  "domain": "atlan.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Pinecone",
+  "ats": "ashby",
+  "slug": "pinecone",
+  "domain": "pinecone.io",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Composio",
+  "ats": "ashby",
+  "slug": "composio",
+  "domain": "composio.dev",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Modal",
+  "ats": "ashby",
+  "slug": "modal",
+  "domain": "modal.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "GitBook",
+  "ats": "ashby",
+  "slug": "gitbook",
+  "domain": "gitbook.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Hightouch",
+  "ats": "ashby",
+  "slug": "hightouch",
+  "domain": "hightouch.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "NVIDIA",
+  "ats": "workday",
+  "slug": "nvidia",
+  "wd": 5,
+  "site": "NVIDIAExternalCareerSite",
+  "domain": "nvidia.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Salesforce",
+  "ats": "workday",
+  "slug": "salesforce",
+  "wd": 12,
+  "site": "External_Career_Site",
+  "domain": "salesforce.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Adobe",
+  "ats": "workday",
+  "slug": "adobe",
+  "wd": 5,
+  "site": "external_experienced",
+  "domain": "adobe.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Intel",
+  "ats": "workday",
+  "slug": "intel",
+  "wd": 1,
+  "site": "External",
+  "domain": "intel.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Walmart Global Tech",
+  "ats": "workday",
+  "slug": "walmart",
+  "wd": 5,
+  "site": "WalmartExternal",
+  "domain": "walmart.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Mastercard",
+  "ats": "workday",
+  "slug": "mastercard",
+  "wd": 1,
+  "site": "CorporateCareers",
+  "domain": "mastercard.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Red Hat",
+  "ats": "workday",
+  "slug": "redhat",
+  "wd": 5,
+  "site": "jobs",
+  "domain": "redhat.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "PayPal",
+  "ats": "workday",
+  "slug": "paypal",
+  "wd": 1,
+  "site": "jobs",
+  "domain": "paypal.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Autodesk",
+  "ats": "workday",
+  "slug": "autodesk",
+  "wd": 1,
+  "site": "Ext",
+  "domain": "autodesk.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "CrowdStrike",
+  "ats": "workday",
+  "slug": "crowdstrike",
+  "wd": 5,
+  "site": "crowdstrikecareers",
+  "domain": "crowdstrike.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Broadcom",
+  "ats": "workday",
+  "slug": "broadcom",
+  "wd": 1,
+  "site": "External_Career",
+  "domain": "broadcom.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Clera",
+  "ats": "ashby",
+  "slug": "clera",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Featherless AI",
+  "ats": "ashby",
+  "slug": "featherlessai",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "AI Labs",
+  "domain": "featherless.ai"
+ },
+ {
+  "name": "Unilever",
+  "ats": "greenhouse",
+  "slug": "unilever",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Welo Global",
+  "ats": "lever",
+  "slug": "weloglobal",
+  "via": "Jobicy",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Tolken",
+  "ats": "ashby",
+  "slug": "tolken",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "mercor",
+  "ats": "ashby",
+  "slug": "mercor",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "ChargePoint",
+  "ats": "greenhouse",
+  "slug": "chargepoint",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "chargepoint.com"
+ },
+ {
+  "name": "Oportun",
+  "ats": "greenhouse",
+  "slug": "oportun",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "oportun.com"
+ },
+ {
+  "name": "Fresh Prints",
+  "ats": "greenhouse",
+  "slug": "freshprints",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "B Lab",
+  "ats": "greenhouse",
+  "slug": "blab",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "JumpCloud",
+  "ats": "lever",
+  "slug": "jumpcloud",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "jumpcloud.com"
+ },
+ {
+  "name": "Mattermost",
+  "ats": "greenhouse",
+  "slug": "mattermost",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Binance",
+  "ats": "greenhouse",
+  "slug": "binance",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "RevenueCat",
+  "ats": "ashby",
+  "slug": "revenuecat",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "revenuecat.com"
+ },
+ {
+  "name": "Chainguard",
+  "ats": "greenhouse",
+  "slug": "chainguard",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "chainguard.dev"
+ },
+ {
+  "name": "Kinsta",
+  "ats": "lever",
+  "slug": "kinsta",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Nebius",
+  "ats": "greenhouse",
+  "slug": "nebius",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "nebius.ai"
+ },
+ {
+  "name": "Karbon",
+  "ats": "greenhouse",
+  "slug": "karbon",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Consensys",
+  "ats": "ashby",
+  "slug": "consensys",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Paddle",
+  "ats": "ashby",
+  "slug": "paddle",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "EverAI",
+  "ats": "ashby",
+  "slug": "everai",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "AppLovin",
+  "ats": "greenhouse",
+  "slug": "applovin",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Canonical",
+  "ats": "greenhouse",
+  "slug": "canonical",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Aghanim",
+  "ats": "ashby",
+  "slug": "aghanim",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Fivetran",
+  "ats": "greenhouse",
+  "slug": "fivetran",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "fivetran.com"
+ },
+ {
+  "name": "Cribl",
+  "ats": "greenhouse",
+  "slug": "cribl",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Cloudbeds",
+  "ats": "greenhouse",
+  "slug": "cloudbeds",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "StackAdapt",
+  "ats": "greenhouse",
+  "slug": "stackadapt",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "WIN Home Inspection",
+  "ats": "greenhouse",
+  "slug": "winhomeinspection",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "wini.com"
+ },
+ {
+  "name": "ICEYE",
+  "ats": "ashby",
+  "slug": "iceye",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "iceye.com"
+ },
+ {
+  "name": "LevelUp",
+  "ats": "lever",
+  "slug": "levelup",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "thelevelup.com"
+ },
+ {
+  "name": "Ashby",
+  "ats": "ashby",
+  "slug": "ashby",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Halter",
+  "ats": "ashby",
+  "slug": "halter",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "ClickUp",
+  "ats": "ashby",
+  "slug": "clickup",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Quince",
+  "ats": "greenhouse",
+  "slug": "quince",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Armada",
+  "ats": "greenhouse",
+  "slug": "armada",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "armada.ai"
+ },
+ {
+  "name": "Precision Medicine Group",
+  "ats": "greenhouse",
+  "slug": "precisionmedicinegroup",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "precisionmedicinegrp.com"
+ },
+ {
+  "name": "Superside",
+  "ats": "lever",
+  "slug": "superside",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Harvey",
+  "ats": "ashby",
+  "slug": "harvey",
+  "domain": "harvey.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Sierra",
+  "ats": "ashby",
+  "slug": "sierra",
+  "domain": "sierra.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Decagon",
+  "ats": "ashby",
+  "slug": "decagon",
+  "domain": "decagon.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Character.AI",
+  "ats": "ashby",
+  "slug": "character",
+  "domain": "character.ai",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Midjourney",
+  "ats": "ashby",
+  "slug": "midjourney",
+  "domain": "midjourney.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Runway",
+  "ats": "ashby",
+  "slug": "runway",
+  "domain": "runwayml.com",
+  "tier": "AI Labs"
+ },
+ {
+  "name": "Swiggy",
+  "ats": "smartrecruiters",
+  "slug": "Swiggy",
+  "domain": "swiggy.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "HighRadius",
+  "ats": "greenhouse",
+  "slug": "highradius",
+  "domain": "highradius.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Hevo Data",
+  "ats": "lever",
+  "slug": "hevodata",
+  "domain": "hevodata.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Zenoti",
+  "ats": "greenhouse",
+  "slug": "zenoti",
+  "domain": "zenoti.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Wise",
+  "ats": "smartrecruiters",
+  "slug": "Wise",
+  "domain": "wise.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Freshworks",
+  "ats": "smartrecruiters",
+  "slug": "Freshworks",
+  "domain": "freshworks.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Ema",
+  "ats": "ashby",
+  "slug": "ema",
+  "domain": "ema.co",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "KKR",
+  "ats": "greenhouse",
+  "slug": "stage",
+  "domain": "kkr.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Netskope",
+  "ats": "greenhouse",
+  "slug": "netskope",
+  "domain": "netskope.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Bureau",
+  "ats": "ashby",
+  "slug": "bureau",
+  "domain": "bureau.id",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Agoda",
+  "ats": "greenhouse",
+  "slug": "agoda",
+  "domain": "agoda.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Grab",
+  "ats": "smartrecruiters",
+  "slug": "Grab",
+  "domain": "grab.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Glance",
+  "ats": "greenhouse",
+  "slug": "glance",
+  "domain": "glance.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Unacademy",
+  "ats": "smartrecruiters",
+  "slug": "Unacademy",
+  "domain": "unacademy.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Hoichoi",
+  "ats": "smartrecruiters",
+  "slug": "Hoichoi",
+  "domain": "hoichoi.tv",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Instahyre",
+  "ats": "smartrecruiters",
+  "slug": "Instahyre",
+  "domain": "instahyre.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "PocketFM",
+  "ats": "lever",
+  "slug": "pocketfm",
+  "domain": "pocketfm.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Smallest.ai",
+  "ats": "ashby",
+  "slug": "smallest",
+  "domain": "smallest.ai",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Bolna",
+  "ats": "ashby",
+  "slug": "bolna",
+  "domain": "bolna.ai",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Upstox",
+  "ats": "smartrecruiters",
+  "slug": "Upstox",
+  "domain": "upstox.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Cars24",
+  "ats": "smartrecruiters",
+  "slug": "Cars24",
+  "domain": "cars24.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "NoBroker",
+  "ats": "smartrecruiters",
+  "slug": "NoBroker",
+  "domain": "nobroker.in",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Whatfix",
+  "ats": "smartrecruiters",
+  "slug": "Whatfix",
+  "domain": "whatfix.com",
+  "tier": "Indian unicorns"
+ },
+ {
+  "name": "Turtlemint",
+  "ats": "smartrecruiters",
+  "slug": "Turtlemint",
+  "domain": "turtlemint.com",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Amazon",
+  "ats": "amazon",
+  "slug": "amazon",
+  "domain": "amazon.com",
+  "tier": "Big Tech & MNC"
+ },
+ {
+  "name": "Motive",
+  "ats": "greenhouse",
+  "slug": "motive",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "gomotive.com"
+ },
+ {
+  "name": "Blink Health",
+  "ats": "greenhouse",
+  "slug": "blinkhealth",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups",
+  "domain": "blinkhealth.com"
+ },
+ {
+  "name": "SOCi",
+  "ats": "greenhouse",
+  "slug": "soci",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Who Gives A Crap",
+  "ats": "greenhouse",
+  "slug": "whogivesacrap",
+  "via": "name",
+  "found": "2026-11-24",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Hire Hangar",
+  "ats": "ashby",
+  "slug": "hirehangar",
+  "via": "name",
+  "found": "2026-12-12",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Clipbook",
+  "ats": "ashby",
+  "slug": "clipbook",
+  "via": "name",
+  "found": "2026-12-12",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "Percona",
+  "ats": "ashby",
+  "slug": "percona",
+  "via": "name",
+  "found": "2026-12-12",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "OneBullEx",
+  "ats": "greenhouse",
+  "slug": "onebullex",
+  "via": "name",
+  "found": "2026-12-12",
+  "tier": "Mid-size & startups"
+ },
+ {
+  "name": "RemotePeople",
+  "ats": "greenhouse",
+  "slug": "remotepeople",
+  "via": "name",
+  "found": "2026-12-12",
+  "tier": "Mid-size & startups"
+ }
+]

@@ -1,0 +1,32 @@
+import { test, expect } from "@playwright/test";
+
+test("filter the skill map, inspect a job, and remember a check-in", async ({page}, info) => {
+  await page.route("https://**/*", route => route.abort());
+  await page.goto("/");
+  await expect(page.getByText("Morning check-in")).toBeVisible();
+  const input = page.getByLabel("Your skills", {exact:true});
+  await input.fill("Python, SQL, AWS");
+  await input.press("Enter");
+  await expect(page.getByText("One skill away")).toBeVisible();
+  const downloading = page.waitForEvent("download");
+  await page.getByRole("button",{name:/Download all/}).click();
+  const report = await downloading;
+  expect(report.suggestedFilename()).toMatch(/^roleweft-gaps-.*csv$/);
+  expect(await report.failure()).toBeNull();
+  await page.locator("button").filter({hasText:/companies ↘|company ↘/}).first().click();
+  await expect(page.getByText(/One gap/)).toBeVisible();
+  await expect(page.locator("main")).toHaveJSProperty("scrollWidth", await page.locator("main").evaluate(el=>el.clientWidth));
+  await page.screenshot({path: info.outputPath("board.png")});
+  const card = page.locator("article").first();
+  await card.getByLabel("Save job").click();
+  await card.click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await expect(page.getByRole("dialog").getByRole("link").first()).toHaveAttribute("href", /^https?:/);
+  await page.keyboard.press("Escape");
+  await page.getByRole("button",{name:/Check in for all/}).click();
+  await page.reload();
+  await expect(page.getByText("0 unseen since check-in")).toBeVisible();
+  await expect(page.getByLabel("Remove Python")).toBeVisible();
+  await page.getByRole("tab",{name:"Pulse"}).click();
+  await expect(page.getByText("The Pulse",{exact:true})).toBeVisible();
+});

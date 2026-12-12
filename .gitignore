@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.tmp
+.vscode/
+node_modules/
+.wrangler/
+/test-results/
+web/test-results/
+web/playwright-report/

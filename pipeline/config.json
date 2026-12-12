@@ -1,0 +1,95 @@
+{
+  "keep_days": 45,
+  "himalayas_pages": 10,
+  "llm": {
+    "max_jobs": 200,
+    "max_news": 60
+  },
+  "linkedin": {
+    "per_search": 25,
+    "searches": [
+      {
+        "keywords": "AI engineer",
+        "location": "India"
+      },
+      {
+        "keywords": "machine learning engineer",
+        "location": "India"
+      },
+      {
+        "keywords": "software engineer",
+        "location": "India"
+      },
+      {
+        "keywords": "frontend developer",
+        "location": "India"
+      },
+      {
+        "keywords": "backend engineer",
+        "location": "India"
+      }
+    ]
+  },
+  "feeds": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "section": "AI"
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "section": "AI"
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "section": "AI"
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "section": "AI"
+    },
+    {
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "section": "AI"
+    },
+    {
+      "name": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "section": "AI"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/",
+      "section": "Tech"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+      "section": "Tech"
+    },
+    {
+      "name": "Hacker News",
+      "url": "https://hnrss.org/frontpage?points=200",
+      "section": "Dev"
+    },
+    {
+      "name": "GitHub Blog",
+      "url": "https://github.blog/feed/",
+      "section": "Dev"
+    },
+    {
+      "name": "Inc42",
+      "url": "https://inc42.com/feed/",
+      "section": "India"
+    },
+    {
+      "name": "YourStory",
+      "url": "https://yourstory.com/feed",
+      "section": "India"
+    }
+  ]
+}
