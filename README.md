@@ -8,7 +8,7 @@ Roleweft answers a practical question for people looking for tech work in India.
 
 1. Add Python, SQL and AWS. Choose your city, experience level and role, or save a shortlist and switch to Saved.
 2. In **One skill away**, open a group to inspect the postings behind it. A role counts if you have at least one of its tags and exactly one tag is missing. The ranking counts roles, then distinct employer names. Fully matched roles appear separately. A missing tag may be optional. The score counts all extracted tags, up to eight per role. It does not estimate interview odds.
-3. Download the CSV to inspect every group, employer and posting link in the filtered sample. The three tiles show the leading groups. The export includes all groups.
+3. Download the CSV to inspect employer and posting links. The three tiles show the leading groups. The export recalculates groups using direct employer listings only. Third-party job boards are excluded.
 4. Check in to remember the IDs across the whole board. On your next visit, filter to listings absent at check-in. An employer returning after a feed outage can show up again. Skills, bookmarks and the last check-in stay in browser storage.
 
 ## Develop

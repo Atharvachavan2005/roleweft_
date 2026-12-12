@@ -16,10 +16,13 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
@@ -38,12 +41,13 @@ jobs:
         run: python pipeline/run.py --no-llm
         env:
           LLM_PROVIDER: "off"
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit data
+        env:
+          PUBLISH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add web/public/data pipeline/state pipeline/companies.json
           git diff --cached --quiet || git commit -m "data: daily refresh $(date -u +%F)"
-          git push
+          git -c credential.helper= -c 'credential.helper=!f() { echo "username=x-access-token"; echo "password=$PUBLISH_TOKEN"; }; f' push origin HEAD:main

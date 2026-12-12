@@ -1,24 +1,51 @@
 """Fetchers. Each returns a list of raw jobs in one shape:
 
 {source, trust, company, title, url, apply_url, loc_text, remote, restrictions, posted, desc, logo, easy_apply, salary, native_id}
-Only official public APIs and RSS here. LinkedIn goes through Apify (their servers), never from this machine directly.
+Public endpoints. The scheduled pipeline never uses personal account sessions.
 """
 import datetime as dt
 import json
 import os
 import re
 import time
+import threading
 import urllib.error
 import urllib.parse
 import urllib.request
 
 from classify import plain
 
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 UTC = dt.timezone.utc
+UA = "Roleweft/1.0 (+https://roleweft.pages.dev/)"
+_HOST_LOCKS = {}
+_PAUSED = set()
+_LAST = {}
+_LOCK = threading.Lock()
 
 
 def http(url: str, data=None, headers: dict | None = None, timeout: int = 30, tries: int = 3) -> bytes:
+    host = urllib.parse.urlsplit(url).hostname
+    if not host or not url.startswith("https://"):
+        raise ValueError("HTTPS required")
+    with _LOCK:
+        gate = _HOST_LOCKS.setdefault(host, threading.Lock())
+    with gate:
+        if host in _PAUSED:
+            raise RuntimeError(f"{host} paused after a rate limit or access denial")
+        wait = _LAST.get(host, 0) + 1 - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            return _request(url, data, headers, timeout, tries)
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 429):
+                _PAUSED.add(host)
+            raise
+        finally:
+            _LAST[host] = time.monotonic()
+
+
+def _request(url, data, headers, timeout, tries):
     body = json.dumps(data).encode() if data is not None else None
     h = {"User-Agent": UA, "Accept": "application/json, */*"}
     if body:
@@ -29,7 +56,7 @@ def http(url: str, data=None, headers: dict | None = None, timeout: int = 30, tr
             with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=timeout) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504) and i < tries - 1:
+            if e.code in (500, 502, 503, 504) and i < tries - 1:
                 time.sleep(4 * (i + 1) ** 2)
                 continue
             raise

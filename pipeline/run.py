@@ -70,7 +70,7 @@ def fetch_companies(companies: list[dict], misses: dict) -> tuple[list[dict], li
         except Exception as e:
             return c, [], e
 
-    with cf.ThreadPoolExecutor(12) as ex:
+    with cf.ThreadPoolExecutor(4) as ex:
         results = list(ex.map(one, fast))
     print(f"  Fetched {len(results)} company feeds. Starting Workday.", flush=True)
     for c in (c for c in active if c["ats"] == "workday"):  # Workday blocks parallel calls
@@ -88,8 +88,7 @@ def fetch_companies(companies: list[dict], misses: dict) -> tuple[list[dict], li
 
 def fetch_boards() -> list[dict]:
     raw = []
-    for name, fn in (("Himalayas", lambda: S.himalayas(CFG["himalayas_pages"])), ("Remotive", S.remotive), ("Jobicy", S.jobicy),
-                     ("LinkedIn", lambda: S.linkedin(CFG["linkedin"]["searches"], CFG["linkedin"]["per_search"]))):
+    for name, fn in (("Himalayas", lambda: S.himalayas(CFG["himalayas_pages"])), ("Remotive", S.remotive), ("Jobicy", S.jobicy)):
         try:
             got = fn()
             print(f"  {name}: {len(got)} raw")
@@ -146,7 +145,7 @@ def build(raw: list[dict], seen: dict, first_run: bool) -> list[dict]:
     return list(jobs.values())
 
 
-# ---------- 3. discovery: new companies from apply links + company names ----------
+# ---------- 3. discovery: new companies from apply links ----------
 
 ATS_URL = [
     ("greenhouse", re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_app\?for=)?([\w-]+)", re.I)),
@@ -157,14 +156,13 @@ ATS_URL = [
 NOT_SLUGS = {"embed", "v1", "api", "jobs", "careers", "job_app", "wday", "en-us"}
 
 
-def discover(raw: list[dict], companies: list[dict], probed: list[str]) -> list[dict]:
+def discover(raw: list[dict], companies: list[dict]) -> list[dict]:
     known = {ckey(c) for c in companies}
-    known_names = {norm(c["name"]) for c in companies}
     new: dict[str, dict] = {}
     for r in raw:
         if r["trust"] == "verified":
             continue
-        text = " ".join(filter(None, [r["url"], r.get("apply_url"), r["desc"][:20000]]))
+        text = " ".join(filter(None, [r["url"], r.get("apply_url")]))
         for ats, rx in ATS_URL:
             for m in rx.finditer(text):
                 slug = m.group(1).rstrip(".-")
@@ -175,24 +173,6 @@ def discover(raw: list[dict], companies: list[dict], probed: list[str]) -> list[
                     c.update(wd=int(m.group(2)), site=m.group(3))
                 if ckey(c) not in known:
                     new[ckey(c)] = c
-    # probe company names we keep seeing on boards (capped, each name tried once ever)
-    names = [r["company"] for r in raw if r["trust"] == "board" and r["company"]]
-    tried, budget = set(probed), 40
-    for name in dict.fromkeys(names):
-        n = norm(name)
-        if budget <= 0 or len(n) < 4 or n in tried or n in known_names:
-            continue
-        tried.add(n)
-        probed.append(n)
-        budget -= 1
-        board = S.greenhouse_board_name(n)
-        if board and norm(board) == n:
-            new.setdefault(f"greenhouse:{n}", {"name": name, "ats": "greenhouse", "slug": n, "via": "name", "found": NOW.date().isoformat(), "tier": "Mid-size & startups"})
-            continue
-        for ats in ("ashby", "lever"):
-            if len(n) >= 5 and S.has_jobs(ats, n):  # shortcut: short slugs collide with other companies, so need >= 5 chars
-                new.setdefault(f"{ats}:{n}", {"name": name, "ats": ats, "slug": n, "via": "name", "found": NOW.date().isoformat(), "tier": "Mid-size & startups"})
-                break
     found = [c for k, c in new.items() if k not in known]
     for c in found:
         print(f"  + discovered {c['name']} on {c['ats']} ({c['slug']})")
@@ -293,7 +273,7 @@ def main():
     use_llm = "--no-llm" not in sys.argv
     companies = json.loads((ROOT / "companies.json").read_text("utf-8"))
     seen, misses = load("seen.json", {}), load("misses.json", {})
-    probed, history = load("probed.json", []), load("history.json", [])
+    history = load("history.json", [])
     domains = load("domains.json", {})  # company name -> website domain ("" = looked up, none found)
     S.DETAILS.update(load("details_cache.json", {}))
 
@@ -312,7 +292,7 @@ def main():
         misses[ckey(c)] = 0 if (not err and kept_by_company[c["name"]]) else misses.get(ckey(c), 0) + 1
 
     print("[3/5] discovering companies")
-    found = discover(raw, companies, probed)
+    found = discover(raw, companies)
     if found:
         companies += found
         (ROOT / "companies.json").write_text(json.dumps(companies, ensure_ascii=False, indent=1), "utf-8")
@@ -350,7 +330,7 @@ def main():
         save(OUT / "news.json", {"stories": news, "radar": radar})
     save(OUT / "meta.json", meta)
     details = {k: v for k, v in S.DETAILS.items() if k in S.LIVE_DETAILS}
-    for name, data in (("seen.json", seen), ("misses.json", misses), ("probed.json", probed), ("history.json", history),
+    for name, data in (("seen.json", seen), ("misses.json", misses), ("history.json", history),
                        ("details_cache.json", details), ("domains.json", domains)):
         save(STATE / name, data)
     print(f"done in {time.time() - t0:.0f}s: {len(jobs)} jobs, {len(news)} stories, "

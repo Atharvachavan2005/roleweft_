@@ -87,7 +87,7 @@ export default function App() {
         </main>
         <footer className="relative border-t border-line py-8 text-center text-xs text-faint">
           <p className="mx-auto mb-3 max-w-xl px-4">Skills, saved jobs and check-ins stay in this browser. Listings can close between updates. Always check the original posting.</p>
-          Jobs from company career pages (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Amazon Jobs) and Himalayas, Remotive, Jobicy. News from the original publishers.
+          Jobs from company career pages (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Amazon Jobs) and <a className="underline" href="https://himalayas.app/">Himalayas</a>, <a className="underline" href="https://remotive.com/">Remotive</a>, <a className="underline" href="https://jobicy.com/">Jobicy</a>. News from the original publishers.
         </footer>
         <BackToTop />
       </div>

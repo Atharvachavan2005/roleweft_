@@ -107,6 +107,7 @@ export default function Jobs({ jobs, meta, category, setCategory }: Props) {
   const [focus, setFocus] = useState("");
   const scoped = useMemo(() => category ? base.filter(j => j.category === category) : base, [category, base]);
   const gaps = useMemo(() => skillGaps(scoped, mine), [scoped, mine]);
+  const exportGaps = useMemo(() => skillGaps(scoped.filter(j => j.trust === "verified"), mine), [scoped, mine]);
   const suggestions = useMemo(() => count(scoped.flatMap(j => j.skills)).map(([s]) => s), [scoped]);
   const list = useMemo(() => {
     const l = focus === "*" ? gaps.complete : focus ? gaps.groups.get(focus) ?? [] : scoped;
@@ -289,7 +290,7 @@ export default function Jobs({ jobs, meta, category, setCategory }: Props) {
                 <strong>{skill}</strong><span className="text-xs">{roles.length} {roles.length === 1 ? "role" : "roles"} · {employers} {employers === 1 ? "company" : "companies"} ↘</span>
               </button>)}
           </div>
-          {gaps.ranked.length > 0 && meta && <button className="mt-3 text-sm font-semibold text-violet underline underline-offset-4" onClick={() => downloadReport(gaps, meta.generated_at.slice(0,10))}>Download all {gaps.ranked.length} skill groups with job links (CSV)</button>}
+          {exportGaps.ranked.length > 0 && meta && <button className="mt-3 text-sm font-semibold text-violet underline underline-offset-4" onClick={() => downloadReport(exportGaps, meta.generated_at.slice(0,10))}>Download {exportGaps.ranked.length} skill groups · direct employers only (CSV)</button>}
           {!gaps.ranked.length && <p className="text-sm">No single gaps here. Add more skills or widen the filters.</p>}
         </section>
       )}

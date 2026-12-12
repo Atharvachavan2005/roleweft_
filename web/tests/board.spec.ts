@@ -1,3 +1,4 @@
+import { readFile } from "node:fs/promises";
 import { test, expect } from "@playwright/test";
 
 test("filter the skill map, inspect a job, and remember a check-in", async ({page}, info) => {
@@ -9,10 +10,11 @@ test("filter the skill map, inspect a job, and remember a check-in", async ({pag
   await input.press("Enter");
   await expect(page.getByText("One skill away")).toBeVisible();
   const downloading = page.waitForEvent("download");
-  await page.getByRole("button",{name:/Download all/}).click();
+  await page.getByRole("button",{name:/direct employers only/}).click();
   const report = await downloading;
   expect(report.suggestedFilename()).toMatch(/^roleweft-gaps-.*csv$/);
   expect(await report.failure()).toBeNull();
+  expect(await readFile(await report.path(), "utf8")).not.toMatch(/"(Himalayas|Remotive|Jobicy)"/);
   await page.locator("button").filter({hasText:/companies ↘|company ↘/}).first().click();
   await expect(page.getByText(/One gap/)).toBeVisible();
   await expect(page.locator("main")).toHaveJSProperty("scrollWidth", await page.locator("main").evaluate(el=>el.clientWidth));
