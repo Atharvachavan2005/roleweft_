@@ -25,7 +25,7 @@ npm ci
 npm run dev
 ```
 
-The committed snapshot is enough for frontend development. Live collection can take many minutes. The default model provider is off. The scheduled workflow passes no Gemini or Apify key. Existing cached summaries may still appear. Optional local overrides belong in an untracked .env file. Never publish keys or private candidate data.
+The committed snapshot is enough for frontend development. Live collection can take many minutes. The default model provider is off locally. The scheduled workflow uses Gemma through the free Gemini API, with the key stored as the GEMINI_API_KEY repository secret. Without that secret it runs on rules only. It passes no Apify key. Optional local overrides belong in an untracked .env file. Never publish keys or private candidate data.
 
 ## Operations
 

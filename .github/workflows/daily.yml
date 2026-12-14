@@ -1,5 +1,5 @@
 # Runs the pipeline every morning on GitHub's servers and commits fresh data.
-# Public sources only. No model credentials or Apify token needed.
+# Public sources only. Summaries use the GEMINI_API_KEY repo secret; without it the run uses rules only.
 name: Daily refresh
 
 on:
@@ -38,9 +38,10 @@ jobs:
           python pipeline/test_refresh.py
 
       - name: Fetch, classify, summarise
-        run: python pipeline/run.py --no-llm
+        run: python pipeline/run.py
         env:
-          LLM_PROVIDER: "off"
+          LLM_PROVIDER: "gemini"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Commit data
         env:
